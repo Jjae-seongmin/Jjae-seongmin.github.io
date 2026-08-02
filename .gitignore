@@ -7,3 +7,6 @@ desktop.ini
 .vscode/
 .idea/
 *.docx
+
+# Claude Code (local workflow aids, not part of the site)
+.claude/
