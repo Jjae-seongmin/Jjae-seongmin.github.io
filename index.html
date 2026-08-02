@@ -49,7 +49,7 @@
         <ul>
           <li><a href="#hero" class="active">Home<br></a></li> <!--section 'hero'로 점프-->
           <li><a href="#about">About</a></li>
-          <li><a href="#portfolio">Project</a></li>
+          <li><a href="#portfolio">Main Project</a></li>
           <li><a href="#personal-project">Personal Project</a></li>
           <li><a href="#contact">Contact</a></li>
         </ul>
@@ -199,9 +199,10 @@
           <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="100">
             <div class="personal-project-card" data-bs-toggle="modal" data-bs-target="#personalProjectModal1">
               <div class="personal-project-thumb">
-                <i class="bi bi-image"></i> <!-- 이미지 준비되면 이 아이콘 대신 <img src="assets/img/personal-project-1.jpg" alt="">로 교체 -->
+                <!-- 아래 img 태그의 src에 텔레그램 스크린샷 파일을 넣어주세요: assets/img/personal-project-telegram-bot-thumb.jpg -->
+                <img src="assets/img/personal-project-telegram-bot-thumb.jpg" alt="매일 아침 뉴스 텔레그램 봇 썸네일" onerror="this.replaceWith(Object.assign(document.createElement('i'),{className:'bi bi-image'}))">
               </div>
-              <h3 class="personal-project-title">(프로젝트 제목)</h3>
+              <h3 class="personal-project-title">매일 아침 뉴스 텔레그램 봇</h3>
             </div>
           </div>
           <!-- End Personal Project Card -->
@@ -215,13 +216,28 @@
         <div class="modal-dialog modal-lg modal-dialog-centered">
           <div class="modal-content">
             <div class="modal-header">
-              <h3 class="modal-title">(프로젝트 제목)</h3>
+              <h3 class="modal-title">매일 아침 뉴스 텔레그램 봇</h3>
               <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
             </div>
             <div class="modal-body">
-              <p class="personal-project-period">(기간 예: 2026.03 - 2026.06)</p>
-              <p class="personal-project-stack"><strong>Stack: </strong>(사용 기술)</p>
-              <p class="personal-project-desc">(프로젝트 상세 설명을 여기에 작성)</p>
+              <p class="personal-project-period">2025 - 진행중</p>
+              <p class="personal-project-stack"><strong>Stack: </strong>Spring Boot, JPA, PostgreSQL, Docker, Render, Telegram Bot API, UptimeRobot</p>
+
+              <h6 class="personal-project-subtitle">개요</h6>
+              <p class="personal-project-desc">매일 아침 텔레그램으로 국내 IT/AI 뉴스(전자신문, AI타임스)를 요약해 발송하는 개인 알림 봇. 정보 습득 자동화와 서버 개발 학습을 목적으로 제작했다.</p>
+              <!-- 아래 img 태그의 src에 오전 8시 발송 텔레그램 스크린샷을 넣어주세요: assets/img/telegram-8am-screenshot.jpg -->
+              <img class="personal-project-screenshot" src="assets/img/telegram-8am-screenshot.jpg" alt="매일 아침 8시에 실제로 발송되는 텔레그램 메시지" onerror="this.replaceWith(Object.assign(document.createElement('i'),{className:'bi bi-image personal-project-screenshot-placeholder'}))">
+              <p class="personal-project-caption">매일 아침 8시, 실제 발송되는 텔레그램 메시지</p>
+
+              <h6 class="personal-project-subtitle">Python → Spring Boot로 다시 만든 이유</h6>
+              <p class="personal-project-desc">Python + GitHub Actions로 만든 1차 버전은 정해진 시간에만 실행되고 종료되는 단발성 스크립트였다. 상시 구동되는 서버 구조와 배포/운영 경험을 쌓기 위해 Spring Boot로 재작성했다. Controller/Service/Repository로 계층을 분리하고, JPA + PostgreSQL로 상태를 관리하며, Docker로 빌드해 Render에 배포했다.</p>
+
+              <h6 class="personal-project-subtitle">아키텍처</h6>
+              <p class="personal-project-desc">Scheduler → Service(NewsFetch/Delivery/Telegram) → Repository → DB 구조로 동작하며, <code>SentArticle</code> 엔티티로 중복 발송을 방지한다.</p>
+              <p class="personal-project-desc">DTO(<code>Article</code>)와 Entity(<code>SentArticle</code>)를 분리한 이유는 책임이 다르기 때문이다. <code>Article</code>은 화면·텔레그램 메시지에 실제로 노출되는 뉴스 정보(title, link, source 등) 전체를 담는 반면, <code>SentArticle</code>은 "이 링크를 보낸 적이 있는가"라는 중복 체크 하나만을 위해 존재하므로 link, 발송 시각 정도의 최소 필드만 가진다. 이렇게 나누면 각 테이블이 어떤 책임을 갖는지 명확해지고, 발송 콘텐츠와 발송 여부 판단용 기록이 뒤섞이지 않는다.</p>
+
+              <h6 class="personal-project-subtitle">트러블슈팅</h6>
+              <p class="personal-project-desc">UptimeRobot 스케줄러를 매일 아침 8시에 실행되도록 설정했지만, 실제로는 예정된 시간에 메시지가 오지 않는 경우가 발생했다. 원인은 Render 무료 플랜이 15분간 외부 요청이 없으면 서버를 자동 종료(spin down)하는 정책이었고, 서버가 꺼지면 그 안에서 함께 돌던 <code>@Scheduled</code> 스케줄러도 같이 멈춰버렸기 때문이다. 외부 모니터링 서비스(UptimeRobot)를 5분 간격 헬스체크로 도입해 15분 무응답 기준을 넘기지 않게 함으로써 서버가 상시 가동 상태를 유지하도록 해결했다.</p>
             </div>
           </div>
         </div>
