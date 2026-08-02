@@ -970,28 +970,125 @@ section,
   margin: 16px;
 }
 
-.personal-project .personal-project-period {
-  font-size: 14px;
-  font-weight: 600;
-  color: var(--accent-color);
+/* Modal chrome: more breathing room, softer/rounder feel */
+.personal-project .modal-content {
+  border: none;
+  border-radius: 14px;
+  overflow: hidden;
 }
 
-.personal-project .personal-project-stack {
-  font-size: 15px;
+.personal-project .modal-header {
+  padding: 28px 32px 20px;
+  border-bottom: none;
+}
+
+.personal-project .modal-title {
+  font-size: 24px;
+  font-weight: 700;
+}
+
+.personal-project .modal-body {
+  padding: 0 32px 36px;
+}
+
+.personal-project .personal-project-meta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  padding-bottom: 24px;
+  margin-bottom: 24px;
+  border-bottom: 1px solid color-mix(in srgb, var(--default-color), transparent 90%);
+}
+
+.personal-project .personal-project-period,
+.personal-project .personal-project-badge {
+  display: inline-flex;
+  align-items: center;
+  font-size: 13px;
+  font-weight: 600;
+  padding: 6px 12px;
+  border-radius: 20px;
+  line-height: 1;
+}
+
+.personal-project .personal-project-period {
+  color: #fff;
+  background-color: var(--accent-color);
+}
+
+.personal-project .personal-project-badge {
+  color: var(--accent-color);
+  background-color: color-mix(in srgb, var(--accent-color), transparent 90%);
 }
 
 .personal-project .personal-project-desc {
-  font-size: 15px;
-  line-height: 1.6;
-  color: color-mix(in srgb, var(--default-color), transparent 15%);
+  font-size: 16.5px;
+  line-height: 1.9;
+  color: color-mix(in srgb, var(--default-color), transparent 10%);
+  margin-bottom: 16px;
+}
+
+.personal-project .personal-project-list {
+  margin: 0 0 16px;
+  padding-left: 0;
+  list-style: none;
+}
+
+.personal-project .personal-project-list li {
+  position: relative;
+  font-size: 16.5px;
+  line-height: 1.8;
+  color: color-mix(in srgb, var(--default-color), transparent 10%);
+  padding-left: 22px;
+  margin-bottom: 10px;
+}
+
+.personal-project .personal-project-list li:last-child {
+  margin-bottom: 0;
+}
+
+.personal-project .personal-project-list li::before {
+  content: "";
+  position: absolute;
+  left: 4px;
+  top: 11px;
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background-color: var(--accent-color);
+}
+
+.personal-project .personal-project-list strong {
+  color: var(--heading-color);
+}
+
+.personal-project .personal-project-desc code,
+.personal-project .personal-project-list code {
+  font-size: 0.9em;
+  padding: 2px 6px;
+  border-radius: 4px;
+  background-color: color-mix(in srgb, var(--default-color), transparent 92%);
+  color: color-mix(in srgb, var(--default-color), transparent 5%);
 }
 
 .personal-project .personal-project-subtitle {
-  font-size: 16px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 18px;
   font-weight: 700;
-  color: var(--accent-color);
-  margin-top: 24px;
-  margin-bottom: 8px;
+  color: var(--heading-color);
+  margin-top: 36px;
+  margin-bottom: 14px;
+}
+
+.personal-project .personal-project-subtitle::before {
+  content: "";
+  width: 4px;
+  height: 18px;
+  border-radius: 2px;
+  background-color: var(--accent-color);
 }
 
 .personal-project .personal-project-subtitle:first-of-type {
@@ -1001,10 +1098,10 @@ section,
 .personal-project .personal-project-screenshot {
   display: block;
   width: 100%;
-  max-width: 100%;
-  border-radius: 8px;
-  margin: 12px 0 4px;
-  box-shadow: 0px 0px 15px rgba(0, 0, 0, 0.1);
+  max-width: 420px;
+  margin: 12px auto 4px;
+  border-radius: 12px;
+  box-shadow: 0px 8px 24px rgba(0, 0, 0, 0.15);
 }
 
 .personal-project .personal-project-screenshot-placeholder {
@@ -1012,18 +1109,20 @@ section,
   align-items: center;
   justify-content: center;
   width: 100%;
+  max-width: 420px;
   aspect-ratio: 16 / 9;
   font-size: 42px;
-  border-radius: 8px;
-  margin: 12px 0 4px;
+  border-radius: 12px;
+  margin: 12px auto 4px;
   background-color: color-mix(in srgb, var(--accent-color), transparent 90%);
   color: color-mix(in srgb, var(--default-color), transparent 60%);
 }
 
 .personal-project .personal-project-caption {
   font-size: 13px;
+  text-align: center;
   color: color-mix(in srgb, var(--default-color), transparent 40%);
-  margin-bottom: 16px;
+  margin-bottom: 8px;
 }
 
 /*--------------------------------------------------------------
