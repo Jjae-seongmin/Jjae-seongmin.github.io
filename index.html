@@ -159,8 +159,7 @@
               <ul class="paar-list">
                 <li><strong>P (Problem)</strong> : 안정적이고 정확한 거북목 판정 알고리즘이 필요.
                 </li>
-                <li><strong>A (Analyze)</strong> : 임계값(baseline+2σ), 'delta_depth' 단일 피처 IF(Isolation Forest) 1D,
-                  'delta_depth+CVA' 2피처 IF 2D 의 세가지 방식을 10회 반복 측정해 F1 score로 비교.
+                <li><strong>A (Analyze)</strong> : 3가지 알고리즘[① 임계값 기반(Baseline+2σ), ② 단일 피처 1D IF, ③ 2피처 2D IF]의 F1-Score를 10회 반복 측정하여 비교.
                 </li>
                 <li><strong>A (Action)</strong> : 세 방식을 모두 실험하고, 각 방식의 오탐(FP)과 F1을 정리해 최종 판정 로직을 결정.</li>
                 <li><strong>R (Result)</strong> : IF 1D가 평균 F1 93.5%로 가장 안정적, 임계값 방식 대비 FP 77 → 37개(약 52% 감소). </li>
@@ -168,6 +167,8 @@
 
             </div>
           </div><!-- End Portfolio Entry -->
+
+          <!-- Portfolio Entry (빈 틀 - 복제해서 더 늘릴 수 있어요) -->
 
 
         </div>
@@ -255,7 +256,8 @@
               <ul class="personal-project-list">
                 <li><strong>문제</strong> — 스케줄러를 매일 아침 8시에 실행되도록 설정했지만, 실제로는 예정된 시간에 메시지가 오지 않았다.</li>
                 <li><strong>원인</strong> — Render 무료 플랜은 15분간 외부 요청이 없으면 서버를 자동 종료(spin down)하는데, 서버가 꺼지면 내부에서 함께 돌던
-                  <code>@Scheduled</code> 스케줄러도 같이 멈춰버렸다.</li>
+                  <code>@Scheduled</code> 스케줄러도 같이 멈춰버렸다.
+                </li>
                 <li><strong>해결</strong> — 외부 모니터링 서비스(UptimeRobot)로 5분 간격 헬스체크를 보내 15분 무응답 기준을 넘기지 않게 함으로써, 서버가 상시 가동
                   상태를 유지하도록 했다.</li>
               </ul>
