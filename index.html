@@ -159,10 +159,11 @@
               <ul class="paar-list">
                 <li><strong>P (Problem)</strong> : 안정적이고 정확한 거북목 판정 알고리즘이 필요.
                 </li>
-                <li><strong>A (Analyze)</strong> : 3가지 알고리즘[① 임계값 기반(Baseline+2σ), ② 단일 피처 1D IF, ③ 2피처 2D IF]의 F1-Score를 10회 반복 측정하여 비교.
+                <li><strong>A (Analyze)</strong> : 3가지 알고리즘[① 임계값 기반(Baseline+2σ), ② 단일 피처 IF(Isolation Forest), ③ 2피처
+                  IF]의 F1-Score를 10회 반복 측정하여 비교.
                 </li>
                 <li><strong>A (Action)</strong> : 세 방식을 모두 실험하고, 각 방식의 오탐(FP)과 F1을 정리해 최종 판정 로직을 결정.</li>
-                <li><strong>R (Result)</strong> : IF 1D가 평균 F1 93.5%로 가장 안정적, 임계값 방식 대비 FP 77 → 37개(약 52% 감소). </li>
+                <li><strong>R (Result)</strong> : 단일 피처 IF 가 평균 F1 93.5%로 가장 안정적, 임계값 방식 대비 FP 77 → 37개(약 52% 감소). </li>
               </ul>
 
             </div>
