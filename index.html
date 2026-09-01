@@ -2,20 +2,22 @@
 <html lang="en">
 
 <head>
-  <meta charset="utf-8"> 
+  <meta charset="utf-8">
   <meta content="width=device-width, initial-scale=1.0" name="viewport"> <!-- 휴대폰에서도 예쁘게 보이도록-->
   <title>Seongmin's Portfolio</title>
   <meta name="description" content="">
   <meta name="keywords" content="">
 
-  <!-- Favicons (탭 옆에 뜨는 작은 아이콘)--> 
+  <!-- Favicons (탭 옆에 뜨는 작은 아이콘)-->
   <link href="assets/img/favicon.png" rel="icon">
   <link href="assets/img/apple-touch-icon.png" rel="apple-touch-icon">
 
   <!-- Fonts -->
   <link href="https://fonts.googleapis.com" rel="preconnect">
   <link href="https://fonts.gstatic.com" rel="preconnect" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Raleway:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+  <link
+    href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Raleway:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+    rel="stylesheet">
 
   <!-- Vendor CSS Files -->
   <link href="assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
@@ -36,7 +38,7 @@
 
 <body class="index-page">
 
-  <header id="header" class="header d-flex align-items-center sticky-top">  <!--상단 네비게이션 바-->
+  <header id="header" class="header d-flex align-items-center sticky-top"> <!--상단 네비게이션 바-->
     <div class="container-fluid container-xl position-relative d-flex align-items-center justify-content-between">
 
       <a href="index.html" class="logo d-flex align-items-center">
@@ -58,14 +60,15 @@
     </div>
   </header>
 
-  <main class="main">  <!-- 본문 -->
+  <main class="main"> <!-- 본문 -->
 
     <!-- Hero Section -->
     <section id="hero" class="hero section dark-background">
 
       <img src="assets/img/hero-img.jpg" alt="" data-aos="fade-in">
 
-      <div class="container d-flex flex-column align-items-center justify-content-center text-center" data-aos="fade-up" data-aos-delay="100">
+      <div class="container d-flex flex-column align-items-center justify-content-center text-center" data-aos="fade-up"
+        data-aos-delay="100">
         <h2>Seongmin Choi</h2>
         <p><span class="typed" data-typed-items="Developer, AI, a Junior"></span></p>
       </div>
@@ -85,7 +88,7 @@
                 <img src="assets/img/about-img3.jpg" class="img-fluid" alt="">
               </div>
               <div class="col-lg-7 about-info">
-                <p><strong>Name: </strong> <span>Seongmin Choi</span></p>  <!--strong : 굵은글씨-->
+                <p><strong>Name: </strong> <span>Seongmin Choi</span></p> <!--strong : 굵은글씨-->
                 <p><strong>Major: </strong> <span>AI Convergence at Dongguk University</span></p>
                 <p><strong>Email: </strong> <span>sungmin7668@dgu.ac.kr</span></p>
                 <p><strong>Phone: </strong> <span>010-4087-5830</span></p>
@@ -98,7 +101,7 @@
               <p><strong>Languages </strong> <span>C, Python</span></p>
               <p><strong>Backend </strong> <span>FastAPI</span></p>
               <p><strong>DataBase </strong> <span>SQLite</span></p>
-              
+
 
             </div>
           </div>
@@ -110,9 +113,9 @@
                 <h4>Major</h4>
                 <h5>2022 - Present</h5>
                 <p><em>AI Convergence at Dongguk University</em></p>
-                
+
               </div>
-              
+
             </div>
           </div>
         </div>
@@ -127,7 +130,7 @@
       <!-- Section Title -->
       <div class="container section-title" data-aos="fade-up">
         <h2>Main Project</h2>
-        
+
       </div><!-- End Section Title -->
 
       <div class="container">
@@ -141,30 +144,36 @@
               <p class="portfolio-period">2026.03 - 2026.06</p>
               <p class="portfolio-summary">실시간으로 자세를 감지함. 사용자의 거북목 교정을 위해 정확하고 안정적인 거북목 판별을 목표로 함.</p>
               <ul class="paar-list">
-                <li><strong>P (Problem)</strong> : 기존 웹캠 서비스는 MediaPipe의 2D 좌표나 신뢰도 낮은 z값에 의존해, 사용자가 상체 전체를 앞으로 움직인 경우와 실제로 목만 빠진 거북목을 구분하지 못함.</li>
-                <li><strong>A (Analyze)</strong> : 'MediaPipe / MediaPipe+Depth Anything V2 Small / MediaPipe+Depth Anything V2 Base' 세 방식을 거북목/전신이동 분리도로 비교.
-</li>
-                <li><strong>A (Action)</strong> : delta_depth(코·어깨의 깊이 차) 를 정의하고 세 방식의 분리도·처리 속도·프레임 노이즈를 측정해, 실시간성과 분리도의 균형이 가장 좋은 Small 모델을 최종 선정.
-</li>
-                <li><strong>R (Result)</strong> :  거북목/전신이동 분리도가 MediaPipe 0.027 → Depth Small 0.801로 약 30배 향상. Base는 2.313(약 87배)으로 더 높았으나 실시간 처리에 미달하고 프레임 노이즈(표준편차 0.523)가 커 제외.
-</li>
+                <li><strong>P (Problem)</strong> : Mediapipe를 사용하는 기존 웹캠 서비스는 사용자가 상체 전체를 앞으로 움직인 경우(전신이동)와 거북목을 구분하지
+                  못함.</li>
+                <li><strong>A (Analyze)</strong> : 'MediaPipe / MediaPipe+Depth Anything V2 Small / MediaPipe+Depth
+                  Anything V2 Base' 세 방식을 거북목/전신이동 분리도로 비교.
+                </li>
+                <li><strong>A (Action)</strong> : delta_depth(코·어깨의 깊이 차) 를 정의하고 세 방식의 분리도·처리 속도·프레임 노이즈를 측정해, 실시간성과
+                  분리도의 균형이 가장 좋은 Small 모델을 최종 선정.
+                </li>
+                <li><strong>R (Result)</strong> : 거북목/전신이동 분리도가 MediaPipe 0.027 → Depth Small 0.801로 약 30배 향상. Base는 실시간
+                  처리에 미달하고 프레임 노이즈가 커 제외.
+                </li>
               </ul>
               <ul class="paar-list">
                 <li><strong>P (Problem)</strong> : 안정적이고 정확한 거북목 판정 알고리즘이 필요.
-</li>
-                <li><strong>A (Analyze)</strong> : 임계값(baseline+2σ), 'delta_depth' 단일 피처 IF(Isolation Forest) 1D, 'delta_depth+CVA' 2피처 IF 2D 를 10회 반복 측정해 F1 score로 비교.
-</li>
+                </li>
+                <li><strong>A (Analyze)</strong> : 임계값(baseline+2σ), 'delta_depth' 단일 피처 IF(Isolation Forest) 1D,
+                  'delta_depth+CVA' 2피처 IF 2D 의 세가지 방식을 10회 반복 측정해 F1 score로 비교.
+                </li>
                 <li><strong>A (Action)</strong> : 세 방식을 모두 실험하고, 각 방식의 오탐(FP)과 F1을 정리해 최종 판정 로직을 결정.</li>
-                <li><strong>R (Result)</strong> : IF 1D가 평균 F1 93.5%로 가장 안정적, Threshold 대비 FP 77 → 37개(약 52% 감소). </li>
+                <li><strong>R (Result)</strong> : IF 1D가 평균 F1 93.5%로 가장 안정적, 임계값 방식 대비 FP 77 → 37개(약 52% 감소). </li>
               </ul>
-              
+
             </div>
           </div><!-- End Portfolio Entry -->
 
           <!-- Portfolio Entry (빈 틀 - 복제해서 더 늘릴 수 있어요) -->
           <div class="col-12" data-aos="fade-up" data-aos-delay="200">
             <div class="portfolio-entry">
-              <h3 class="portfolio-name">11111위의 포트폴리오 부분, 아무리 생각해도 압축해야할듯... <span class="portfolio-tag">- (분류)</span></h3>
+              <h3 class="portfolio-name">11111위의 포트폴리오 부분, 아무리 생각해도 압축해야할듯... <span class="portfolio-tag">- (분류)</span>
+              </h3>
               <p class="portfolio-period">(기간 예: 2024.03 - 2024.06)</p>
               <p class="portfolio-summary">(간단한 설명)</p>
               <ul class="paar-list">
@@ -199,7 +208,8 @@
             <div class="personal-project-card" data-bs-toggle="modal" data-bs-target="#personalProjectModal1">
               <div class="personal-project-thumb">
                 <!-- 아래 img 태그의 src에 텔레그램 스크린샷 파일을 넣어주세요: assets/img/personal-project-telegram-bot-thumb.jpg -->
-                <img src="assets/img/personal-project-telegram-bot-thumb.jpg" alt="매일 아침 뉴스 텔레그램 봇 썸네일" onerror="this.replaceWith(Object.assign(document.createElement('i'),{className:'bi bi-image'}))">
+                <img src="assets/img/personal-project-telegram-bot-thumb.jpg" alt="매일 아침 뉴스 텔레그램 봇 썸네일"
+                  onerror="this.replaceWith(Object.assign(document.createElement('i'),{className:'bi bi-image'}))">
               </div>
               <h3 class="personal-project-title">매일 아침 뉴스 텔레그램 봇</h3>
             </div>
@@ -230,31 +240,39 @@
               </div>
 
               <h6 class="personal-project-subtitle">개요</h6>
-              <p class="personal-project-desc">매일 아침 텔레그램으로 국내 IT/AI 뉴스(전자신문, AI타임스)를 요약해 발송하는 개인 알림 봇. 정보 습득 자동화와 서버 개발 학습을 목적으로 제작했다.</p>
+              <p class="personal-project-desc">매일 아침 텔레그램으로 국내 IT/AI 뉴스(전자신문, AI타임스)를 요약해 발송하는 개인 알림 봇. 정보 습득 자동화와 서버 개발
+                학습을 목적으로 제작했다.</p>
               <!-- 아래 img 태그의 src에 오전 8시 발송 텔레그램 스크린샷을 넣어주세요: assets/img/telegram-8am-screenshot.jpg -->
-              <img class="personal-project-screenshot" src="assets/img/telegram-8am-screenshot.jpg" alt="매일 아침 8시에 실제로 발송되는 텔레그램 메시지" onerror="this.replaceWith(Object.assign(document.createElement('i'),{className:'bi bi-image personal-project-screenshot-placeholder'}))">
+              <img class="personal-project-screenshot" src="assets/img/telegram-8am-screenshot.jpg"
+                alt="매일 아침 8시에 실제로 발송되는 텔레그램 메시지"
+                onerror="this.replaceWith(Object.assign(document.createElement('i'),{className:'bi bi-image personal-project-screenshot-placeholder'}))">
               <p class="personal-project-caption">매일 아침 8시, 실제 발송되는 텔레그램 메시지</p>
 
               <h6 class="personal-project-subtitle">Python → Spring Boot로 다시 만든 이유</h6>
               <ul class="personal-project-list">
-                <li><strong>실행 방식</strong> — Python + GitHub Actions는 정해진 시간에만 실행되고 종료되는 단발성 스크립트였다. 상시 구동되는 서버 경험을 쌓고 싶었다.</li>
+                <li><strong>실행 방식</strong> — Python + GitHub Actions는 정해진 시간에만 실행되고 종료되는 단발성 스크립트였다. 상시 구동되는 서버 경험을 쌓고
+                  싶었다.</li>
                 <li><strong>구조</strong> — Controller / Service / Repository로 계층을 분리해 역할을 명확히 나눴다.</li>
                 <li><strong>배포</strong> — Docker로 빌드하고 Render에 배포하며, JPA + PostgreSQL로 상태를 관리한다.</li>
               </ul>
 
               <h6 class="personal-project-subtitle">아키텍처</h6>
-              <p class="personal-project-desc">Scheduler → Service(NewsFetch/Delivery/Telegram) → Repository → DB 구조로 동작하며, <code>SentArticle</code> 엔티티로 중복 발송을 방지한다.</p>
+              <p class="personal-project-desc">Scheduler → Service(NewsFetch/Delivery/Telegram) → Repository → DB 구조로
+                동작하며, <code>SentArticle</code> 엔티티로 중복 발송을 방지한다.</p>
               <ul class="personal-project-list">
                 <li><strong>Article (DTO)</strong> — 화면·텔레그램 메시지에 실제로 노출되는 뉴스 정보(title, link, source 등) 전체를 담는다.</li>
-                <li><strong>SentArticle (Entity)</strong> — "이 링크를 보낸 적이 있는가"라는 중복 체크 하나만을 위해 존재해, link와 발송 시각 정도의 최소 필드만 가진다.</li>
+                <li><strong>SentArticle (Entity)</strong> — "이 링크를 보낸 적이 있는가"라는 중복 체크 하나만을 위해 존재해, link와 발송 시각 정도의 최소
+                  필드만 가진다.</li>
                 <li>발송 콘텐츠와 발송 여부 판단용 기록의 책임을 나눠, 각 테이블이 무엇을 위한 것인지 명확하게 유지했다.</li>
               </ul>
 
               <h6 class="personal-project-subtitle">트러블슈팅</h6>
               <ul class="personal-project-list">
                 <li><strong>문제</strong> — 스케줄러를 매일 아침 8시에 실행되도록 설정했지만, 실제로는 예정된 시간에 메시지가 오지 않았다.</li>
-                <li><strong>원인</strong> — Render 무료 플랜은 15분간 외부 요청이 없으면 서버를 자동 종료(spin down)하는데, 서버가 꺼지면 내부에서 함께 돌던 <code>@Scheduled</code> 스케줄러도 같이 멈춰버렸다.</li>
-                <li><strong>해결</strong> — 외부 모니터링 서비스(UptimeRobot)로 5분 간격 헬스체크를 보내 15분 무응답 기준을 넘기지 않게 함으로써, 서버가 상시 가동 상태를 유지하도록 했다.</li>
+                <li><strong>원인</strong> — Render 무료 플랜은 15분간 외부 요청이 없으면 서버를 자동 종료(spin down)하는데, 서버가 꺼지면 내부에서 함께 돌던
+                  <code>@Scheduled</code> 스케줄러도 같이 멈춰버렸다.</li>
+                <li><strong>해결</strong> — 외부 모니터링 서비스(UptimeRobot)로 5분 간격 헬스체크를 보내 15분 무응답 기준을 넘기지 않게 함으로써, 서버가 상시 가동
+                  상태를 유지하도록 했다.</li>
               </ul>
             </div>
           </div>
@@ -268,7 +286,8 @@
 
 
   <!-- Scroll Top -->
-  <a href="#" id="scroll-top" class="scroll-top d-flex align-items-center justify-content-center"><i class="bi bi-arrow-up-short"></i></a>
+  <a href="#" id="scroll-top" class="scroll-top d-flex align-items-center justify-content-center"><i
+      class="bi bi-arrow-up-short"></i></a>
 
   <!-- Preloader -->
   <div id="preloader"></div>
