@@ -8,5 +8,6 @@ desktop.ini
 .idea/
 *.docx
 
-# Claude Code (local workflow aids, not part of the site)
-.claude/
+# Antigravity / Gemini (local workflow aids, not part of the site)
+GEMINI.md
+.agents/
